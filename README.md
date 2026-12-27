@@ -1,48 +1,15 @@
-✨
-V2 Available Now!Redesigned UI · More features · Faster performance
-Upgrade to V2 →
-✕
-github profile markdown generator logo
-GitHub Profile README Generator
-Star this repo
-24514
-Fork on GitHub
-8401
-
-back to edit
-
-copy-markdown
-
-download markdown
-
-download backup
-
-preview
 <h1 align="center">Hi 👋, I'm @nhrifat22</h1>
-<h3 align="center">An aspiring Frontend Developer from Bangladesh</h3>
+<h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nhrifat22&label=Profile%20views&color=0e75b6&style=flat" alt="nhrifat22" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nhrifat22" alt="nhrifat22" /></a> </p>
 
-- 🔭 I’m currently working on Personal Web Development Projects **Bangla News 24**
-
-- 🌱 I’m currently learning **React, Next.js, TypeScript**
-
-- 👯 I’m looking to collaborate on **Frontend Web Development Projects**
-
-- 🤝 I’m looking for help with **Advanced React and Next.js**
-
-- 💬 Ask me about **HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS**
-
-- 📫 How to reach me **nhrifat22@gmail.com**
-
-- ⚡ Fun fact **I love learning new technologies and building cool things with code! 🚀**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://linkedin.com/in/nahid-hasan-rifat-7488a9339" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nahid-hasan-rifat-7488a9339" height="30" width="40" /></a>
+<a href="https://fb.com/nrifat22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nrifat22" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/n_rifat22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="n_rifat22" height="30" width="40" /></a>
-<a href="https://discord.gg/nahidhasanrifat." target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="nahidhasanrifat." height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -53,28 +20,3 @@ preview
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nhrifat22&show_icons=true&locale=en" alt="nhrifat22" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nhrifat22&" alt="nhrifat22" /></p>
-
-Support 🙏
-Are you using the tool and happy with it to create your GitHub Profile?
-Your kind support keeps open-source tools like this free for others.
-tweet github profile readme generator
-Let the world know how you feel using this tool. Share with others on twitter.
-Tip💰
-Buy ko-fi for rahuldkjainBuy me a ko-fi
-Donate rahuldkjain via paypal
-Buy rahuldkjain A CoffeeBuy me a coffee
-github profile markdown generator logo
-GitHub Profile README Generator
-Pages
-Addons
-Support
-About
-More
-Github
-Releases
-Issues
-Pull Requests
-Join Community
-Discord of the community
-Developed in India 🇮🇳
-Buy Me a Coffee
